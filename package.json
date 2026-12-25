@@ -1,0 +1,18 @@
+{
+  "name": "guttu",
+  "version": "0.1.0",
+  "description": "See what a website or JavaScript app does, with proof.",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "bin": "guttu.mjs",
+  "engines": {
+    "node": ">=24.2"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "acorn": "^8.19.2"
+  }
+}
