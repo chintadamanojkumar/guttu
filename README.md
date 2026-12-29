@@ -14,6 +14,8 @@ line and column, so you can check it yourself.
 You need [Node.js](https://nodejs.org) 24.2 or newer.
 
 ```bash
+git clone https://github.com/chintadamanojkumar/guttu.git
+cd guttu
 npm install
 node guttu.mjs https://example.com
 node guttu.mjs ./my-app
@@ -71,9 +73,10 @@ This shows what the code can do, not what it did. Server code and code loaded la
 npm test
 ```
 
-## Rights
+## Licence
 
-Copyright (c) 2026 chintadamanojkumar. All rights reserved.
+[MIT](LICENSE), copyright (c) 2026 chintadamanojkumar. You may use, change and
+share this code, as long as you keep the copyright and licence text.
 
 The JavaScript parser, [acorn](https://github.com/acornjs/acorn), is a separate
 MIT-licensed package by its own authors. npm downloads it when you install; its

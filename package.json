@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "See what a website or JavaScript app does, with proof.",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "bin": "guttu.mjs",
   "engines": {
